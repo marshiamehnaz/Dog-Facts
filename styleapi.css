@@ -1,0 +1,17 @@
+button{
+    background-color:bisque;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+
+p{
+    background-color:blanchedalmond;
+    border: 1px solid black;
+    line-height: 1.4;
+    font-style:normal;
+
+}
+body{
+    background-color: ivory;
+}
